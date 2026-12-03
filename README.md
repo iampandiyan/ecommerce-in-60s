@@ -11,6 +11,9 @@ Material for my LinkedIn video series: the discussions, documents and decisions 
 
 ## Days
 
-| Day | Topic | Material |
-|---|---|---|
-| 2 | Design before code | [day2](day2/) |
+| Day | Topic | Video | Material |
+|---|---|---|---|
+| - | Series Intro | [LinkedIn](https://lnkd.in/p/gRvbXDiV) | - |
+| 1 | The whole system | [LinkedIn](https://lnkd.in/p/gQsHs6Vj) | - |
+| 2 | Design before code | - | [day2](day2/) |
+| 3 | Eight prompting strategies | - | [day3](day3/) |

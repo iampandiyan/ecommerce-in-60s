@@ -2,6 +2,8 @@
 
 I did not start with code. I started with design and architecture.
 
+Video: [Day 2 on LinkedIn](https://lnkd.in/p/gqDHfwKR)
+
 ## Read in this order
 
 | # | File | What it is |

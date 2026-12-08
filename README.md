@@ -16,6 +16,7 @@ Material for my LinkedIn video series: the discussions, documents and decisions 
 | - | Series Intro | [LinkedIn](https://lnkd.in/p/gRvbXDiV) | - |
 | 1 | The whole system | [LinkedIn](https://lnkd.in/p/gQsHs6Vj) | - |
 | 2 | Design before code | [LinkedIn](https://lnkd.in/p/gqDHfwKR) | [day2](day2/) |
-| 3 | Eight prompting strategies | - | [day3](day3/) |
+| 3 | Eight prompting strategies | [LinkedIn](https://lnkd.in/p/gdQsp_rs) | [day3](day3/) |
 | 4 | From laptop to live server | [LinkedIn](https://lnkd.in/p/g_W4exhR) | [day4](day4/) |
+| 5 | My architecture in five parts | [LinkedIn](https://lnkd.in/p/gKaDUMjn) | - |
 | 7 | Elasticsearch: a hands-on guide | - | [day7](day7/) |

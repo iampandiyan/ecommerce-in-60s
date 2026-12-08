@@ -1,0 +1,127 @@
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0,
+    "analysis": {
+      "filter": {
+        "shop_synonyms": {
+          "type": "synonym",
+          "synonyms": [
+            "raincoat, rain coat, poncho",
+            "earphones, earbuds, headphones"
+          ]
+        },
+        "autocomplete_edge": {
+          "type": "edge_ngram",
+          "min_gram": 2,
+          "max_gram": 15
+        },
+        "english_stop": {
+          "type": "stop",
+          "stopwords": "_english_"
+        },
+        "english_stem": {
+          "type": "stemmer",
+          "language": "english"
+        },
+        "english_possessive": {
+          "type": "stemmer",
+          "language": "possessive_english"
+        }
+      },
+      "analyzer": {
+        "sayt_search": {
+          "type": "custom",
+          "tokenizer": "standard",
+          "filter": [
+            "lowercase",
+            "asciifolding"
+          ]
+        },
+        "sayt_index": {
+          "type": "custom",
+          "tokenizer": "standard",
+          "filter": [
+            "lowercase",
+            "asciifolding",
+            "autocomplete_edge"
+          ]
+        },
+        "name_english": {
+          "type": "custom",
+          "tokenizer": "standard",
+          "filter": [
+            "english_possessive",
+            "lowercase",
+            "asciifolding",
+            "english_stop",
+            "english_stem"
+          ]
+        },
+        "name_english_syn": {
+          "type": "custom",
+          "tokenizer": "standard",
+          "filter": [
+            "english_possessive",
+            "lowercase",
+            "asciifolding",
+            "shop_synonyms",
+            "english_stop",
+            "english_stem"
+          ]
+        }
+      }
+    }
+  },
+  "mappings": {
+    "dynamic": "strict",
+    "properties": {
+      "id": {
+        "type": "keyword"
+      },
+      "name": {
+        "type": "text",
+        "analyzer": "name_english",
+        "search_analyzer": "name_english_syn",
+        "fields": {
+          "keyword": {
+            "type": "keyword"
+          },
+          "sayt": {
+            "type": "text",
+            "analyzer": "sayt_index",
+            "search_analyzer": "sayt_search"
+          }
+        }
+      },
+      "brand": {
+        "type": "text",
+        "fields": {
+          "keyword": {
+            "type": "keyword"
+          }
+        }
+      },
+      "category": {
+        "type": "keyword"
+      },
+      "description": {
+        "type": "text",
+        "analyzer": "english"
+      },
+      "priceMinor": {
+        "type": "long"
+      },
+      "inStock": {
+        "type": "boolean"
+      },
+      "ratingCount": {
+        "type": "integer"
+      },
+      "createdAt": {
+        "type": "date",
+        "format": "yyyy-MM-dd"
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+[
+  {"id": "p001", "priceMinor": 219900, "note": "price drop: only the price changes"},
+  {"id": "p002", "priceMinor": 119900, "inStock": false, "note": "price drop and out of stock"}
+]

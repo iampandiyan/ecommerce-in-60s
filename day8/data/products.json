@@ -1,0 +1,194 @@
+[
+ {
+  "id": "p01",
+  "name": "Cushioned Running Shoes",
+  "brand": "Stride",
+  "category": "footwear",
+  "description": "Lightweight shoes with soft cushioning for daily runs and road training.",
+  "priceMinor": 349900
+ },
+ {
+  "id": "p02",
+  "name": "Trail Running Shoes",
+  "brand": "Stride",
+  "category": "footwear",
+  "description": "Grippy outsole shoes for muddy trails and long runs.",
+  "priceMinor": 429900
+ },
+ {
+  "id": "p03",
+  "name": "Leather Formal Shoes",
+  "brand": "Tailor",
+  "category": "footwear",
+  "description": "Polished leather shoes for office and weddings.",
+  "priceMinor": 279900
+ },
+ {
+  "id": "p04",
+  "name": "Rubber Flip Flops",
+  "brand": "Beach",
+  "category": "footwear",
+  "description": "Simple rubber slippers for the beach and the bathroom.",
+  "priceMinor": 39900
+ },
+ {
+  "id": "p05",
+  "name": "Sports Sandals",
+  "brand": "Trek",
+  "category": "footwear",
+  "description": "Strapped sandals with a firm sole for walks and light hikes.",
+  "priceMinor": 129900
+ },
+ {
+  "id": "p06",
+  "name": "Rubber Gumboots",
+  "brand": "Drizzle",
+  "category": "footwear",
+  "description": "Tall waterproof boots for wet streets and the monsoon.",
+  "priceMinor": 89900
+ },
+ {
+  "id": "p07",
+  "name": "Monsoon Rain Coat",
+  "brand": "Drizzle",
+  "category": "outerwear",
+  "description": "Long raincoat with a hood for wet weather commutes.",
+  "priceMinor": 129900
+ },
+ {
+  "id": "p08",
+  "name": "Reusable Rain Poncho",
+  "brand": "Drizzle",
+  "category": "outerwear",
+  "description": "Hooded poncho that covers you and your bag in a downpour.",
+  "priceMinor": 49900
+ },
+ {
+  "id": "p09",
+  "name": "Fleece Pullover",
+  "brand": "Nimbus",
+  "category": "outerwear",
+  "description": "Soft warm fleece for cool evenings.",
+  "priceMinor": 99900
+ },
+ {
+  "id": "p10",
+  "name": "Wool Blazer",
+  "brand": "Tailor",
+  "category": "outerwear",
+  "description": "Smart wool blend blazer for office and parties.",
+  "priceMinor": 449900
+ },
+ {
+  "id": "p11",
+  "name": "Studio Headphones QC-45",
+  "brand": "Aural",
+  "category": "audio",
+  "description": "Over-ear headphones with noise cancelling and a long battery.",
+  "priceMinor": 1299900
+ },
+ {
+  "id": "p12",
+  "name": "Studio Headphones QC-35",
+  "brand": "Aural",
+  "category": "audio",
+  "description": "Older over-ear headphones with a wired option.",
+  "priceMinor": 799900
+ },
+ {
+  "id": "p13",
+  "name": "True Wireless Earbuds",
+  "brand": "Aural",
+  "category": "audio",
+  "description": "Small earbuds with a charging case.",
+  "priceMinor": 299900
+ },
+ {
+  "id": "p14",
+  "name": "Sports Neckband Earphones",
+  "brand": "Stride",
+  "category": "audio",
+  "description": "Sweat-proof neckband earphones for the gym.",
+  "priceMinor": 149900
+ },
+ {
+  "id": "p15",
+  "name": "20W Fast Charger",
+  "brand": "Voltix",
+  "category": "accessories",
+  "description": "Wall charger that powers a phone quickly.",
+  "priceMinor": 79900
+ },
+ {
+  "id": "p16",
+  "name": "Power Bank 10000mAh",
+  "brand": "Voltix",
+  "category": "accessories",
+  "description": "Pocket battery pack to charge your phone on the go.",
+  "priceMinor": 119900
+ },
+ {
+  "id": "p17",
+  "name": "Stainless Steel Water Bottle 1L",
+  "brand": "Frost",
+  "category": "kitchen",
+  "description": "Keeps drinks cold for a full day.",
+  "priceMinor": 69900
+ },
+ {
+  "id": "p18",
+  "name": "Air Fryer 4L",
+  "brand": "Crisp",
+  "category": "kitchen",
+  "description": "Cooks crispy food with very little oil.",
+  "priceMinor": 449900
+ },
+ {
+  "id": "p19",
+  "name": "Yoga Mat 6mm",
+  "brand": "Zen",
+  "category": "fitness",
+  "description": "Non-slip mat for yoga and floor exercises.",
+  "priceMinor": 59900
+ },
+ {
+  "id": "p20",
+  "name": "Dumbbell Set 10kg",
+  "brand": "Iron",
+  "category": "fitness",
+  "description": "Pair of adjustable weights for home workouts.",
+  "priceMinor": 199900
+ },
+ {
+  "id": "p21",
+  "name": "LED Desk Lamp",
+  "brand": "Lumen",
+  "category": "home",
+  "description": "Bright lamp with adjustable arm for studying.",
+  "priceMinor": 89900
+ },
+ {
+  "id": "p22",
+  "name": "Laptop Backpack 30L",
+  "brand": "Carry",
+  "category": "bags",
+  "description": "Padded backpack for a laptop, with a rain cover.",
+  "priceMinor": 199900
+ },
+ {
+  "id": "p23",
+  "name": "Travel Duffel Bag",
+  "brand": "Carry",
+  "category": "bags",
+  "description": "Roomy bag for weekend trips.",
+  "priceMinor": 149900
+ },
+ {
+  "id": "p24",
+  "name": "Compact Windproof Umbrella",
+  "brand": "Drizzle",
+  "category": "accessories",
+  "description": "Folding umbrella that survives strong wind.",
+  "priceMinor": 59900
+ }
+]

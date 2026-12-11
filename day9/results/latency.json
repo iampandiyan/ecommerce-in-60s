@@ -1,0 +1,82 @@
+{
+ "network_baseline_get_models_ms": {
+  "first_with_handshake": 1515,
+  "then": {
+   "n": 7,
+   "p50": 47,
+   "p95": 47,
+   "min": 31,
+   "max": 47,
+   "mean": 42
+  }
+ },
+ "bge-m3": {
+  "n": 20,
+  "p50": 907,
+  "p95": 1421,
+  "min": 797,
+  "max": 1594,
+  "mean": 1029,
+  "providers": {
+   "Parasail": 9,
+   "DeepInfra": 11
+  }
+ },
+ "multilingual-e5-large": {
+  "n": 20,
+  "p50": 1695,
+  "p95": 2859,
+  "min": 938,
+  "max": 4718,
+  "mean": 1852,
+  "providers": {
+   "DeepInfra": 20
+  }
+ },
+ "openai-3-small": {
+  "n": 20,
+  "p50": 1125,
+  "p95": 1266,
+  "min": 828,
+  "max": 1312,
+  "mean": 1120,
+  "providers": {
+   "OpenAI": 20
+  }
+ },
+ "voyage-4-lite": {
+  "n": 20,
+  "p50": 812,
+  "p95": 969,
+  "min": 750,
+  "max": 1719,
+  "mean": 878,
+  "providers": {
+   "VoyageAI by MongoDB": 20
+  }
+ },
+ "pplx-embed-0.6b": {
+  "n": 20,
+  "p50": 843,
+  "p95": 953,
+  "min": 734,
+  "max": 968,
+  "mean": 846,
+  "providers": {
+   "Perplexity": 20
+  }
+ },
+ "qwen3-embedding-8b": {
+  "n": 20,
+  "p50": 2922,
+  "p95": 5875,
+  "min": 1188,
+  "max": 20032,
+  "mean": 4109,
+  "providers": {
+   "SiliconFlow": 1,
+   "Nebius": 13,
+   "DeepInfra": 6
+  }
+ }
+}

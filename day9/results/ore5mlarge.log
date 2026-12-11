@@ -1,0 +1,43 @@
+
+[21:28:36] model intfloat/multilingual-e5-large  key ore5mlarge  dims 1024  batch 32
+[21:28:36] backfill (all products into vec_ore5mlarge_1024) ...
+[21:32:55] 2000 scanned, 1981 embedded so far (8.0/s)
+[21:32:55] 2044 scanned, 2024 embedded so far (7.9/s)
+[21:32:55] scanned 2044, embedded 2024, already current 0, not in the search index 20 (run the catalog reindex, then backfill again), 255.0s
+[21:32:55] BACKFILL_SECONDS 258.5
+[21:32:55] eval tables:
+[21:35:22] model ore5mlarge (1024 dims), 58 golden queries
+[21:35:22] 
+[21:35:22] TUNE set (38 queries)
+[21:35:22] configuration                        P@10    MRR   nDCG  lexica nDCG  paraph nDCG  intent nDCG  multil nDCG   junk
+[21:35:22] ------------------------------------------------------------------------------------------------------------------
+[21:35:22] keywords only                        0.32   0.35   0.33         1.00         0.21         0.00         0.00    50%
+[21:35:22] hybrid sim>=0.00 boost=10            0.94   0.94   0.94         1.00         0.94         0.83         1.00   100%
+[21:35:22] hybrid sim>=0.20 boost=10            0.94   0.94   0.94         1.00         0.94         0.83         1.00   100%
+[21:35:22] hybrid sim>=0.30 boost=10            0.94   0.94   0.94         1.00         0.94         0.83         1.00   100%
+[21:35:22] hybrid sim>=0.40 boost=10            0.94   0.94   0.94         1.00         0.94         0.83         1.00   100%
+[21:35:22] hybrid sim>=0.50 boost=10            0.94   0.94   0.94         1.00         0.94         0.83         1.00   100%
+[21:35:22] hybrid sim>=0.60 boost=10            0.94   0.94   0.94         1.00         0.94         0.83         1.00   100%
+[21:35:22] hybrid sim>=0.70 boost=10            0.94   0.94   0.94         1.00         0.94         0.83         1.00   100%
+[21:35:22] hybrid sim>=0.75 boost=10            0.94   0.94   0.94         1.00         0.94         0.83         1.00   100%
+[21:35:22] hybrid sim>=0.80 boost=10            0.86   0.92   0.87         1.00         0.94         0.74         0.45    50%
+[21:35:22] hybrid sim>=0.85 boost=10            0.39   0.48   0.40         1.00         0.35         0.04         0.00    50%
+[21:35:22] 
+[21:35:22] HOLDOUT set (20 queries): the numbers to believe
+[21:35:22] configuration                        P@10    MRR   nDCG  lexica nDCG  paraph nDCG  intent nDCG  multil nDCG   junk
+[21:35:22] ------------------------------------------------------------------------------------------------------------------
+[21:35:22] keywords only                        0.36   0.44   0.37         1.00         0.27         0.07         0.00     0%
+[21:35:22] hybrid sim>=0.00 boost=10            0.98   1.00   0.99         1.00         0.97         1.00         1.00   100%
+[21:35:22] hybrid sim>=0.20 boost=10            0.98   1.00   0.99         1.00         0.97         1.00         1.00   100%
+[21:35:22] hybrid sim>=0.30 boost=10            0.98   1.00   0.99         1.00         0.97         1.00         1.00   100%
+[21:35:22] hybrid sim>=0.40 boost=10            0.98   1.00   0.99         1.00         0.97         1.00         1.00   100%
+[21:35:22] hybrid sim>=0.50 boost=10            0.98   1.00   0.99         1.00         0.97         1.00         1.00   100%
+[21:35:22] hybrid sim>=0.60 boost=10            0.98   1.00   0.99         1.00         0.97         1.00         1.00   100%
+[21:35:22] hybrid sim>=0.70 boost=10            0.98   1.00   0.99         1.00         0.97         1.00         1.00   100%
+[21:35:22] hybrid sim>=0.75 boost=10            0.98   1.00   0.99         1.00         0.97         1.00         1.00   100%
+[21:35:22] hybrid sim>=0.80 boost=10            0.80   0.83   0.81         1.00         0.97         0.60         0.00     0%
+[21:35:22] hybrid sim>=0.85 boost=10            0.36   0.50   0.38         1.00         0.30         0.07         0.00     0%
+[21:35:22] 
+[21:35:22] best on the tune set: hybrid sim>=0.00 boost=10  ->  holdout nDCG 0.99, junk 100%
+[21:35:23] EVAL_SECONDS 148.0
+[21:35:23] done

@@ -20,3 +20,5 @@ Material for my LinkedIn video series: the discussions, documents and decisions 
 | 4 | From laptop to live server | [LinkedIn](https://lnkd.in/p/g_W4exhR) | [day4](day4/) |
 | 5 | My architecture in five parts | [LinkedIn](https://lnkd.in/p/gKaDUMjn) | - |
 | 7 | Elasticsearch: a hands-on guide | - | [day7](day7/) |
+| 8 | Semantic search: keyword vs meaning vs hybrid | - | [day8](day8/) |
+| 9 | Choosing an embedding model: nine models, three rules | - | [day9](day9/) |

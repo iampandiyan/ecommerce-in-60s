@@ -1,0 +1,8 @@
+
+[21:40:18] model voyageai/voyage-4-lite  key orvoyage4lite  dims 1024  batch 32
+[21:40:18] backfill (all products into vec_orvoyage4lite_1024) ...
+[21:42:19] 2000 scanned, 1981 embedded so far (17.3/s)
+[21:42:19] 2044 scanned, 2024 embedded so far (17.1/s)
+[21:42:19] scanned 2044, embedded 2024, already current 0, not in the search index 20 (run the catalog reindex, then backfill again), 118.7s
+[21:42:19] BACKFILL_SECONDS 121.5
+[21:42:19] eval tables:

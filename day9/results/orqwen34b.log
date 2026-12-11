@@ -1,0 +1,43 @@
+
+[22:14:49] model qwen/qwen3-embedding-4b  key orqwen34b  dims 2560  batch 32
+[22:14:49] backfill (all products into vec_orqwen34b_2560) ...
+[22:22:42] 2000 scanned, 1981 embedded so far (4.3/s)
+[22:22:42] 2044 scanned, 2024 embedded so far (4.3/s)
+[22:22:42] scanned 2044, embedded 2024, already current 0, not in the search index 20 (run the catalog reindex, then backfill again), 470.5s
+[22:22:42] BACKFILL_SECONDS 473.0
+[22:22:42] eval tables:
+[22:26:36] model orqwen34b (2560 dims), 58 golden queries
+[22:26:36] 
+[22:26:36] TUNE set (38 queries)
+[22:26:36] configuration                        P@10    MRR   nDCG  lexica nDCG  paraph nDCG  intent nDCG  multil nDCG   junk
+[22:26:36] ------------------------------------------------------------------------------------------------------------------
+[22:26:36] keywords only                        0.32   0.35   0.33         1.00         0.21         0.00         0.00    50%
+[22:26:36] hybrid sim>=0.00 boost=10            0.97   0.97   0.97         1.00         0.94         1.00         1.00   100%
+[22:26:36] hybrid sim>=0.20 boost=10            0.97   0.97   0.97         1.00         0.94         1.00         1.00   100%
+[22:26:36] hybrid sim>=0.30 boost=10            0.97   0.97   0.97         1.00         0.94         1.00         1.00    50%
+[22:26:36] hybrid sim>=0.40 boost=10            0.94   0.94   0.94         1.00         0.94         0.83         1.00    50%
+[22:26:36] hybrid sim>=0.50 boost=10            0.83   0.86   0.83         1.00         0.86         0.50         0.87    50%
+[22:26:36] hybrid sim>=0.60 boost=10            0.53   0.72   0.57         1.00         0.55         0.26         0.23    50%
+[22:26:36] hybrid sim>=0.70 boost=10            0.32   0.34   0.33         1.00         0.21         0.00         0.00    50%
+[22:26:36] hybrid sim>=0.75 boost=10            0.32   0.34   0.33         1.00         0.21         0.00         0.00    50%
+[22:26:36] hybrid sim>=0.80 boost=10            0.32   0.34   0.33         1.00         0.21         0.00         0.00    50%
+[22:26:36] hybrid sim>=0.85 boost=10            0.32   0.34   0.33         1.00         0.21         0.00         0.00    50%
+[22:26:36] 
+[22:26:36] HOLDOUT set (20 queries): the numbers to believe
+[22:26:36] configuration                        P@10    MRR   nDCG  lexica nDCG  paraph nDCG  intent nDCG  multil nDCG   junk
+[22:26:36] ------------------------------------------------------------------------------------------------------------------
+[22:26:36] keywords only                        0.36   0.44   0.37         1.00         0.27         0.07         0.00     0%
+[22:26:36] hybrid sim>=0.00 boost=10            0.97   0.97   0.97         1.00         1.00         0.82         1.00   100%
+[22:26:36] hybrid sim>=0.20 boost=10            0.97   0.97   0.97         1.00         1.00         0.82         1.00   100%
+[22:26:36] hybrid sim>=0.30 boost=10            0.97   0.97   0.97         1.00         1.00         0.82         1.00   100%
+[22:26:36] hybrid sim>=0.40 boost=10            0.91   0.97   0.92         1.00         1.00         0.77         0.61    50%
+[22:26:36] hybrid sim>=0.50 boost=10            0.79   0.89   0.82         1.00         0.95         0.52         0.28     0%
+[22:26:36] hybrid sim>=0.60 boost=10            0.42   0.50   0.43         1.00         0.40         0.07         0.00     0%
+[22:26:36] hybrid sim>=0.70 boost=10            0.36   0.44   0.37         1.00         0.27         0.07         0.00     0%
+[22:26:36] hybrid sim>=0.75 boost=10            0.36   0.44   0.37         1.00         0.27         0.07         0.00     0%
+[22:26:36] hybrid sim>=0.80 boost=10            0.36   0.44   0.37         1.00         0.27         0.07         0.00     0%
+[22:26:36] hybrid sim>=0.85 boost=10            0.36   0.44   0.37         1.00         0.27         0.07         0.00     0%
+[22:26:36] 
+[22:26:36] best on the tune set: hybrid sim>=0.30 boost=10  ->  holdout nDCG 0.97, junk 100%
+[22:26:36] EVAL_SECONDS 234.4
+[22:26:36] done

@@ -22,3 +22,4 @@ Material for my LinkedIn video series: the discussions, documents and decisions 
 | 7 | Elasticsearch: a hands-on guide | [LinkedIn](https://lnkd.in/p/gDxaXdqY) | [day7](day7/) |
 | 8 | Semantic search: keyword vs meaning vs hybrid | [LinkedIn](https://lnkd.in/p/gub2ERiG) | [day8](day8/) |
 | 9 | Choosing an embedding model: nine models, three rules | [LinkedIn](https://lnkd.in/p/gW3rtwkX) | [day9](day9/) |
+| 10 | How a review travels: spam, abuse and personal data checked before it goes public | - | [day10](day10/) |

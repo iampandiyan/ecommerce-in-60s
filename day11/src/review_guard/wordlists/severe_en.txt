@@ -1,0 +1,33 @@
+# Severe English words: personal insults, slurs and strong vulgar abuse. One word per line; lines starting with # are comments.
+# NOT here on purpose: damn, hell, crap, shit, bloody, sucks. Used as emphasis in an honest review ("damn good phone"),
+# they are left to the model, which can read the sentence. Edit this file to match your own policy.
+asshole
+assholes
+bastard
+bastards
+bitch
+bitches
+cunt
+cunts
+dickhead
+dickheads
+dumbass
+fucker
+fuckers
+motherfucker
+motherfuckers
+jackass
+shithead
+scumbag
+scumbags
+prick
+whore
+slut
+retard
+retards
+imbecile
+imbeciles
+moron
+morons
+idiot
+idiots

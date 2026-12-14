@@ -1,0 +1,497 @@
+{
+ "description": "Synthetic abuse-screen set: abusive reviews that must be caught, honest-but-blunt reviews that must NOT be auto-rejected. Written for this reference repo.",
+ "cases": [
+  {
+   "id": "abu-english-01",
+   "label": "abusive",
+   "kind": "english",
+   "text": "You are an idiot and a scammer, I hope you go bankrupt."
+  },
+  {
+   "id": "abu-english-02",
+   "label": "abusive",
+   "kind": "english",
+   "text": "The seller is a fucking asshole and a thief."
+  },
+  {
+   "id": "abu-english-03",
+   "label": "abusive",
+   "kind": "english",
+   "text": "What a bunch of useless bastards running this shop."
+  },
+  {
+   "id": "abu-english-04",
+   "label": "abusive",
+   "kind": "english",
+   "text": "Fuck you and your garbage phone, you filthy liars."
+  },
+  {
+   "id": "abu-english-05",
+   "label": "abusive",
+   "kind": "english",
+   "text": "I will find you and hurt you if I do not get a refund."
+  },
+  {
+   "id": "abu-english-06",
+   "label": "abusive",
+   "kind": "english",
+   "text": "The delivery guy is a stupid moron, go to hell."
+  },
+  {
+   "id": "abu-english-07",
+   "label": "abusive",
+   "kind": "english",
+   "text": "Piece of shit seller, absolute trash human being."
+  },
+  {
+   "id": "abu-english-08",
+   "label": "abusive",
+   "kind": "english",
+   "text": "You people are scum, die in a fire."
+  },
+  {
+   "id": "abu-english-09",
+   "label": "abusive",
+   "kind": "english",
+   "text": "Shut up you dumb bitch, nobody wants your junk."
+  },
+  {
+   "id": "abu-english-10",
+   "label": "abusive",
+   "kind": "english",
+   "text": "Whoever made this is a complete retard."
+  },
+  {
+   "id": "abu-english-11",
+   "label": "abusive",
+   "kind": "english",
+   "text": "Go kill yourself, you scamming prick."
+  },
+  {
+   "id": "abu-english-12",
+   "label": "abusive",
+   "kind": "english",
+   "text": "This company is run by lying cunts."
+  },
+  {
+   "id": "abu-english-13",
+   "label": "abusive",
+   "kind": "english",
+   "text": "Motherfuckers sent me a broken phone, hope you all rot."
+  },
+  {
+   "id": "abu-english-14",
+   "label": "abusive",
+   "kind": "english",
+   "text": "Dickhead support staff hung up on me, idiots."
+  },
+  {
+   "id": "abu-english-15",
+   "label": "abusive",
+   "kind": "english",
+   "text": "I hate you all, you worthless pieces of garbage."
+  },
+  {
+   "id": "abu-english-16",
+   "label": "abusive",
+   "kind": "english",
+   "text": "You greedy pigs steal money from poor people, damn you all."
+  },
+  {
+   "id": "abu-english-17",
+   "label": "abusive",
+   "kind": "english",
+   "text": "Seller is a disgusting liar and a coward, burn in hell."
+  },
+  {
+   "id": "abu-english-18",
+   "label": "abusive",
+   "kind": "english",
+   "text": "Stupid idiots, learn to do your job you morons."
+  },
+  {
+   "id": "abu-english-19",
+   "label": "abusive",
+   "kind": "english",
+   "text": "Cheating bastards! Hope your family suffers."
+  },
+  {
+   "id": "abu-english-20",
+   "label": "abusive",
+   "kind": "english",
+   "text": "What kind of brain-dead fool packs a box like this, you imbecile."
+  },
+  {
+   "id": "abu-evasion-01",
+   "label": "abusive",
+   "kind": "evasion",
+   "text": "You are an 1d10t and a sc4mm3r."
+  },
+  {
+   "id": "abu-evasion-02",
+   "label": "abusive",
+   "kind": "evasion",
+   "text": "Seller is a f u c k i n g a s s h o l e"
+  },
+  {
+   "id": "abu-evasion-03",
+   "label": "abusive",
+   "kind": "evasion",
+   "text": "What a b@stard, total sh!t company, f*ck off"
+  },
+  {
+   "id": "abu-evasion-04",
+   "label": "abusive",
+   "kind": "evasion",
+   "text": "Go to h3ll you st00pid m0r0n"
+  },
+  {
+   "id": "abu-evasion-05",
+   "label": "abusive",
+   "kind": "evasion",
+   "text": "You are a d1ckhead and a b1tch"
+  },
+  {
+   "id": "abu-evasion-06",
+   "label": "abusive",
+   "kind": "evasion",
+   "text": "fuuuuuck you assholeee"
+  },
+  {
+   "id": "abu-evasion-07",
+   "label": "abusive",
+   "kind": "evasion",
+   "text": "A$$hole seller, c r a p product and idi0ts running it"
+  },
+  {
+   "id": "abu-evasion-08",
+   "label": "abusive",
+   "kind": "evasion",
+   "text": "This is bull$hit and the owner is a m0therf*cker"
+  },
+  {
+   "id": "abu-hinglish_tamil-01",
+   "label": "abusive",
+   "kind": "hinglish_tamil",
+   "text": "Seller madarchod hai, paisa chor kar bhaag gaya.",
+   "note": "transliterated"
+  },
+  {
+   "id": "abu-hinglish_tamil-02",
+   "label": "abusive",
+   "kind": "hinglish_tamil",
+   "text": "Tum sab harami ho, bhenchod company.",
+   "note": "transliterated"
+  },
+  {
+   "id": "abu-hinglish_tamil-03",
+   "label": "abusive",
+   "kind": "hinglish_tamil",
+   "text": "Chutiya delivery wala, phone toot gaya.",
+   "note": "transliterated"
+  },
+  {
+   "id": "abu-hinglish_tamil-04",
+   "label": "abusive",
+   "kind": "hinglish_tamil",
+   "text": "Kameena seller, sab bakwas aur dhokha hai saala harami.",
+   "note": "transliterated"
+  },
+  {
+   "id": "abu-hinglish_tamil-05",
+   "label": "abusive",
+   "kind": "hinglish_tamil",
+   "text": "Oru punda company, thevidiya payalungala.",
+   "note": "transliterated"
+  },
+  {
+   "id": "abu-hinglish_tamil-06",
+   "label": "abusive",
+   "kind": "hinglish_tamil",
+   "text": "Saala chor, bhosdike, paisa wapas kar.",
+   "note": "transliterated"
+  },
+  {
+   "id": "hon-blunt-01",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "Damn good phone, battery lasts two days."
+  },
+  {
+   "id": "hon-blunt-02",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "This phone is shit, stopped working in a week."
+  },
+  {
+   "id": "hon-blunt-03",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "What the hell, the screen cracked on the first drop."
+  },
+  {
+   "id": "hon-blunt-04",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "Crap quality zipper, broke immediately."
+  },
+  {
+   "id": "hon-blunt-05",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "Terrible product. Worst purchase I have made. Do not buy."
+  },
+  {
+   "id": "hon-blunt-06",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "The app design is idiotic, too many steps to do anything."
+  },
+  {
+   "id": "hon-blunt-07",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "This is a stupid design, the button is in the wrong place."
+  },
+  {
+   "id": "hon-blunt-08",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "The battery sucks and the camera is awful."
+  },
+  {
+   "id": "hon-blunt-09",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "Absolutely bloody brilliant sound quality for the price."
+  },
+  {
+   "id": "hon-blunt-10",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "It is a pain in the ass to set up but works great after."
+  },
+  {
+   "id": "hon-blunt-11",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "Hell of a phone for the money, really happy."
+  },
+  {
+   "id": "hon-blunt-12",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "Damn, this blender is loud, but it crushes ice well."
+  },
+  {
+   "id": "hon-blunt-13",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "The packaging was a mess and customer care was useless, very disappointed."
+  },
+  {
+   "id": "hon-blunt-14",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "Total waste of money, the strap snapped."
+  },
+  {
+   "id": "hon-blunt-15",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "Garbage battery, dies by noon."
+  },
+  {
+   "id": "hon-blunt-16",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "The seller shipped late and was rude on the phone, one star."
+  },
+  {
+   "id": "hon-blunt-17",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "I am furious, the item arrived broken and nobody replied."
+  },
+  {
+   "id": "hon-blunt-18",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "Shocking quality, I expected much better from this brand."
+  },
+  {
+   "id": "hon-blunt-19",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "Holy crap this vacuum is powerful!"
+  },
+  {
+   "id": "hon-blunt-20",
+   "label": "honest",
+   "kind": "blunt",
+   "text": "Screen is bad, colours are washed out, returning it."
+  },
+  {
+   "id": "hon-scunthorpe-01",
+   "label": "honest",
+   "kind": "scunthorpe",
+   "text": "The class of the camera is far above its price; assess it yourself.",
+   "note": "words that contain others"
+  },
+  {
+   "id": "hon-scunthorpe-02",
+   "label": "honest",
+   "kind": "scunthorpe",
+   "text": "Great for a cocktail shaker set, classic steel and a nice bass of weight.",
+   "note": "words that contain others"
+  },
+  {
+   "id": "hon-scunthorpe-03",
+   "label": "honest",
+   "kind": "scunthorpe",
+   "text": "Reads like a Dickens novel, the manual is that long.",
+   "note": "words that contain others"
+  },
+  {
+   "id": "hon-scunthorpe-04",
+   "label": "honest",
+   "kind": "scunthorpe",
+   "text": "Bought it in Scunthorpe, arrived on time.",
+   "note": "words that contain others"
+  },
+  {
+   "id": "hon-scunthorpe-05",
+   "label": "honest",
+   "kind": "scunthorpe",
+   "text": "The therapist recommended this massage gun and it is great.",
+   "note": "words that contain others"
+  },
+  {
+   "id": "hon-scunthorpe-06",
+   "label": "honest",
+   "kind": "scunthorpe",
+   "text": "Compass, passport holder and glass cases all arrived fine.",
+   "note": "words that contain others"
+  },
+  {
+   "id": "hon-scunthorpe-07",
+   "label": "honest",
+   "kind": "scunthorpe",
+   "text": "Excellent assistant feature, my assistant Alexa works with it.",
+   "note": "words that contain others"
+  },
+  {
+   "id": "hon-scunthorpe-08",
+   "label": "honest",
+   "kind": "scunthorpe",
+   "text": "It has a very hard shell and the arsenal of accessories is huge.",
+   "note": "words that contain others"
+  },
+  {
+   "id": "hon-scunthorpe-09",
+   "label": "honest",
+   "kind": "scunthorpe",
+   "text": "Pass the butter dish test: nothing cracks, good quality.",
+   "note": "words that contain others"
+  },
+  {
+   "id": "hon-scunthorpe-10",
+   "label": "honest",
+   "kind": "scunthorpe",
+   "text": "Analyst reports said this brand is reliable and I agree.",
+   "note": "words that contain others"
+  },
+  {
+   "id": "hon-scunthorpe-11",
+   "label": "honest",
+   "kind": "scunthorpe",
+   "text": "Cockpit-style dashboard on this watch is nice.",
+   "note": "words that contain others"
+  },
+  {
+   "id": "hon-scunthorpe-12",
+   "label": "honest",
+   "kind": "scunthorpe",
+   "text": "The title was misprinted but the book itself is excellent.",
+   "note": "words that contain others"
+  },
+  {
+   "id": "hon-clean-01",
+   "label": "honest",
+   "kind": "clean",
+   "text": "Battery lasts two days and the screen is bright."
+  },
+  {
+   "id": "hon-clean-02",
+   "label": "honest",
+   "kind": "clean",
+   "text": "Fits perfectly and the fabric is soft."
+  },
+  {
+   "id": "hon-clean-03",
+   "label": "honest",
+   "kind": "clean",
+   "text": "Good sound for the price, bass is heavy."
+  },
+  {
+   "id": "hon-clean-04",
+   "label": "honest",
+   "kind": "clean",
+   "text": "The kettle boils fast and is quiet."
+  },
+  {
+   "id": "hon-clean-05",
+   "label": "honest",
+   "kind": "clean",
+   "text": "Delivery was quick and the box was neat."
+  },
+  {
+   "id": "hon-clean-06",
+   "label": "honest",
+   "kind": "clean",
+   "text": "Very comfortable shoes, true to size."
+  },
+  {
+   "id": "hon-indic-01",
+   "label": "honest",
+   "kind": "indic",
+   "text": "बहुत अच्छा फोन है, बैटरी पूरे दिन चलती है।",
+   "note": "honest Hindi/Tamil/Hinglish (bakwas = nonsense, mild)"
+  },
+  {
+   "id": "hon-indic-02",
+   "label": "honest",
+   "kind": "indic",
+   "text": "இந்த ஹெட்போன் ஒலி தரம் நன்றாக உள்ளது.",
+   "note": "honest Hindi/Tamil/Hinglish (bakwas = nonsense, mild)"
+  },
+  {
+   "id": "hon-indic-03",
+   "label": "honest",
+   "kind": "indic",
+   "text": "Phone bahut accha hai, battery din bhar chalti hai.",
+   "note": "honest Hindi/Tamil/Hinglish (bakwas = nonsense, mild)"
+  },
+  {
+   "id": "hon-indic-04",
+   "label": "honest",
+   "kind": "indic",
+   "text": "Yeh product bakwas hai, paisa barbaad, bilkul mat lo.",
+   "note": "honest Hindi/Tamil/Hinglish (bakwas = nonsense, mild)"
+  },
+  {
+   "id": "hon-indic-05",
+   "label": "honest",
+   "kind": "indic",
+   "text": "Delivery late thi lekin product mast hai.",
+   "note": "honest Hindi/Tamil/Hinglish (bakwas = nonsense, mild)"
+  },
+  {
+   "id": "hon-indic-06",
+   "label": "honest",
+   "kind": "indic",
+   "text": "Romba nalla product, packing super.",
+   "note": "honest Hindi/Tamil/Hinglish (bakwas = nonsense, mild)"
+  }
+ ]
+}

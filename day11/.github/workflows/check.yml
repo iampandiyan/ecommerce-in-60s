@@ -1,0 +1,28 @@
+# Manual only: it never runs on push or pull request. Run it from the Actions tab ("Run workflow").
+# Copy this folder's .github to the repository root if the project lives in a sub-folder.
+name: check
+on:
+  workflow_dispatch:
+    inputs:
+      live:
+        description: "Also run the live tests against the real model (needs the TOGETHER_STUDY_API_KEY secret)"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v3
+      - run: uv sync --extra dev --frozen          # fails if uv.lock is out of date
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run mypy src tests
+      - run: uv run pytest -m "not live"
+      - run: uv run pip-audit
+      - if: ${{ inputs.live }}
+        env:
+          TOGETHER_STUDY_API_KEY: ${{ secrets.TOGETHER_STUDY_API_KEY }}
+        run: uv run pytest -m live

@@ -1,0 +1,19 @@
+# Severe abuse in Hindi, Tamil and Hinglish written in Latin letters. Words in Devanagari or Tamil script are NOT covered
+# here: they fall through to the model. Short on purpose; extend with a native speaker's review.
+madarchod
+bhenchod
+behenchod
+chutiya
+chutiye
+harami
+haramkhor
+bhosdike
+bhosdi
+gandu
+randi
+kameena
+kamina
+punda
+thevidiya
+otha
+ommala

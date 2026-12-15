@@ -1,5 +1,7 @@
 # Day 4: From my laptop to a live server
 
+Video: [Day 4 on LinkedIn](https://lnkd.in/p/g_W4exhR)
+
 How I deploy my demo online shop: I write and test code on my laptop, push it to a private GitHub repo, and click one button to put it on my own server. Pushing code never deploys anything.
 
 This folder has what you need to build the same flow:

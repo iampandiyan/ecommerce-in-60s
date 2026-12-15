@@ -1,5 +1,7 @@
 # Semantic search with embeddings: keyword vs meaning vs hybrid
 
+Video: [Day 8 on LinkedIn](https://lnkd.in/p/gub2ERiG)
+
 One small, self-contained demo. A shopper types **"jogging sneakers"**. The product is called **"Cushioned Running Shoes"**. No word is the same, so keyword search finds nothing. Meaning-based search finds it. Hybrid search combines both.
 
 Everything you need is in this folder. It needs only a local Elasticsearch. No API key, no download.

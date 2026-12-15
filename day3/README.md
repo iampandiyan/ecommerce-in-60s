@@ -1,5 +1,7 @@
 # Day 3: Eight prompting strategies
 
+Video: [Day 3 on LinkedIn](https://lnkd.in/p/gdQsp_rs)
+
 Claude Code wrote the code for my demo online shop. These are the eight strategies I used to guide it.
 
 | # | Strategy | In one line |

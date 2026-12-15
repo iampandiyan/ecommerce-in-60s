@@ -1,5 +1,7 @@
 # How I chose an embedding model: nine models, three rules
 
+Video: [Day 9 on LinkedIn](https://lnkd.in/p/gW3rtwkX)
+
 The model with the best score is not the one I chose.
 
 My shop needs an embedding model to search by meaning. A wrong choice means slow search, poor results or a big bill. So I compared nine models through one API (OpenRouter), changing only the settings.

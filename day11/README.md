@@ -1,5 +1,7 @@
 # review-guard: how to moderate user reviews with an LLM, and keep a tricky prompt from breaking it
 
+Video: [Day 11 on LinkedIn](https://lnkd.in/p/d8iftA37)
+
 A working reference, not a toy: real rules, a free abuse screen, a real model call (Instructor on Together AI), a strict
 schema, fail-closed handling, a review state machine, spot checks, a red-team suite with an ablation table, and an
 evaluation with hard gates. Copy any part you need.

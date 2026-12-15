@@ -1,5 +1,7 @@
 # Day 10: how a review travels, from the buyer to the product page
 
+Video: [Day 10 on LinkedIn](https://lnkd.in/p/dMRAva8K)
+
 On my ecommerce website anyone can write a review for the products. What if it has spam, abusive language, or someone's email or phone number? This folder is a small, self-contained version of the flow that decides what goes public. It is plain Python and SQLite. No server, no Docker, no API key.
 
 ## Run it

@@ -1,5 +1,7 @@
 # Elasticsearch for beginners
 
+Video: [Day 7 on LinkedIn](https://lnkd.in/p/gDxaXdqY)
+
 A hands-on guide: install it, design an index, load data, keep it up to date, and search it, in Python, Java and plain REST.
 
 **Start here:** download `ELASTICSEARCH_GUIDE.html` and open it in a browser (GitHub shows only its source). It explains every lesson and contains the code. The folders here are the runnable version.
